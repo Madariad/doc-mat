@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 375" width="800" height="375"><defs>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M 20 0 L 0 0 0 20" fill="none" stroke="#e0ebf1" stroke-width="1"/></pattern>
+<pattern id="tiles" width="46" height="42" patternUnits="userSpaceOnUse"><rect width="46" height="42" fill="#dcf2fa"/><path d="M46 0H0V42" fill="none" stroke="#a8cddd" stroke-width="1.2"/></pattern>
+<pattern id="wall" width="13" height="13" patternUnits="userSpaceOnUse"><rect width="13" height="13" fill="#d1dee7"/><path d="M0 13L13 0M-6 6L6 -6M7 20L20 7" stroke="#98adbd" stroke-width="1.4"/></pattern>
+<marker id="arr" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="8" refY="5" orient="auto-start-reverse"><path d="M0 1L9 5L0 9Z" fill="#065d78"/></marker>
+<style>text{font-family:DejaVu Sans, sans-serif;fill:#123649;font-size:24px;font-weight:600}.dim{stroke:#065d78;stroke-width:2;marker-start:url(#arr);marker-end:url(#arr)}.ext{stroke:#76a3b1;stroke-width:1.4}.badge{font-size:27px;fill:white}.fence{stroke:#0c819e;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}</style></defs>
+<rect x="1" y="1" width="798" height="373" rx="20" fill="#f7fcfe" stroke="#bdd3df"/>
+<rect x="20" y="20" width="760" height="335" rx="13" fill="url(#grid)"/><rect x="35" y="35" width="46" height="46" rx="11" fill="#075b77"/><text x="58" y="67" text-anchor="middle" class="badge">A</text>
+<rect x="230" y="100" width="368" height="216" rx="2" fill="url(#tiles)" stroke="#163e59" stroke-width="6"/>
+<path class="ext" d="M230 99V58M598 99V58M228 100H170M228 316H170"/>
+<line class="dim" x1="232" y1="70" x2="596" y2="70"/><rect x="379" y="54" width="70" height="31" rx="7" fill="#f7fcfe"/><text x="414" y="77" text-anchor="middle">8 м</text>
+<line class="dim" x1="183" y1="102" x2="183" y2="314"/><rect x="147" y="193" width="72" height="33" rx="7" fill="#f7fcfe"/><text x="183" y="218" text-anchor="middle">6 м</text>
+</svg>

@@ -9,7 +9,7 @@
 <body>
 
   <!-- ========================================================================
-       ШАПКА САЙТА В СТИЛЕ УЧЕБНОГО АТЛАСА И ПРЕЗЕНТАЦИИ
+       ШАПКА САТА В СТИЛЕ УЧЕБНОГО АТЛАСА И ПРЕЗЕНТАЦИИ
        ======================================================================== -->
   <header class="atlas-header">
     <div class="atlas-topbar">
@@ -69,6 +69,19 @@
        ======================================================================== -->
   <main class="main-workspace">
     <div class="container">
+
+      <!-- ГЛАВНАЯ НАВИГАЦИЯ РЕЖИМОВ (КАТАЛОГ 27 КЕЙСОВ / ӨЗ БЕТІҢШЕ ШЫҒАР) -->
+      <nav class="primary-mode-bar" aria-label="Main sections">
+        <button id="modeCatalogBtn" class="mode-nav-btn active" onclick="switchAppMode('catalog')">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          <span id="modeCatalogLabel">27 өндірістік кейс</span>
+        </button>
+        <button id="modePracticeBtn" class="mode-nav-btn mode-practice-cta" onclick="switchAppMode('practice')">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          <span id="modePracticeLabel">Өз бетіңше шығар</span>
+          <span id="modePracticeBadge" class="mode-cta-badge">A · B · C</span>
+        </button>
+      </nav>
 
       <!-- ====================================================================
            РАЗДЕЛ 1: КАТАЛОГ ЗАДАЧ С МИНИ-ЧЕРТЕЖАМИ И ФИЛЬТРАМИ
@@ -383,6 +396,254 @@
         </div>
       </section>
 
+      <!-- ====================================================================
+           РАЗДЕЛ 3: «ӨЗ БЕТІҢШЕ ШЫҒАР / РЕШИ САМ» (3 ЗАДАЧИ A, B, C)
+           ==================================================================== -->
+      <section id="practiceSection" class="hide">
+
+        <!-- ПОДРАЗДЕЛ 3.1: СПИСОК 3 САМОСТОЯТЕЛЬНЫХ ЗАДАЧ (A · B · C) -->
+        <div id="practiceListView">
+          <div class="practice-intro-banner">
+            <div class="practice-intro-text">
+              <div id="pracIntroEyebrow" class="practice-eyebrow">ӨЗІНДІК ПРАКТИКУМ · 1-КЕЗЕҢ</div>
+              <h2 id="pracIntroTitle" class="practice-intro-title">Өз бетіңше шығар</h2>
+              <p id="pracIntroLead" class="practice-intro-lead"></p>
+            </div>
+            <div class="practice-flow-chips" id="pracFlowChips"></div>
+          </div>
+
+          <div id="practiceCardsGrid" class="practice-cards-grid"></div>
+        </div>
+
+        <!-- ПОДРАЗДЕЛ 3.2: РАБОЧЕЕ ОКНО КОНКРЕТНОЙ ЗАДАЧИ -->
+        <div id="practiceTaskView" class="hide">
+          <div class="practice-toolbar">
+            <button id="pracBackListBtn" class="nav-action-btn" onclick="closePracticeTask()">
+              ← Өздік есептер тізіміне
+            </button>
+            <div id="pracQuickSwitcher" class="prac-quick-switcher"></div>
+          </div>
+
+          <div class="practice-sheet">
+            <!-- Шапка задачи: Уровень, Предмет, Класс -->
+            <div class="poster-banner">
+              <div class="poster-banner-left">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f6c44e" stroke-width="2.2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                <span id="pracBannerTitle" class="poster-subject-title"></span>
+              </div>
+              <div id="pracGradeFlag" class="poster-grade-flag"></div>
+            </div>
+
+            <!-- Подшапка: Профессия, Уровень, Заголовок -->
+            <div class="poster-subbanner">
+              <div class="job-tab-group">
+                <div class="job-green-badge">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 18a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v2z"/><path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5"/><path d="M4 15v-3a6 6 0 0 1 6-6h0"/><path d="M14 6h0a6 6 0 0 1 6 6v3"/></svg>
+                  <span id="pracJobBadge"></span>
+                </div>
+                <h2 id="pracTaskHeading" class="poster-task-heading"></h2>
+              </div>
+              <div id="pracMetaBadges" style="display:flex; gap:8px; flex-wrap:wrap;"></div>
+            </div>
+
+            <!-- Индикатор 4 шагов работы ученика -->
+            <div id="pracStepperBar" class="practice-stepper"></div>
+
+            <!-- Основное тело задачи -->
+            <div class="practice-body">
+
+              <!-- ШАГ 1: Есептің шарты + Сызба + Қысқа ереже + Тұспал -->
+              <div class="prac-step-card">
+                <div class="prac-step-hdr">
+                  <span class="prac-step-num">1</span>
+                  <h3 id="pracStep1Title">Есептің шарты</h3>
+                </div>
+                <div class="prac-step-content">
+                  <p id="pracProblemText" class="prac-problem-text"></p>
+                  <div class="prac-goal-box">
+                    <strong id="pracGoalLabel"></strong>
+                    <span id="pracGoalText"></span>
+                  </div>
+
+                  <!-- Чертёж из архива клиента (строго после условия!) -->
+                  <figure class="prac-diagram-figure">
+                    <img id="pracDiagramImg" class="prac-diagram-img" src="" alt="" />
+                  </figure>
+
+                  <!-- Кнопки: «Қысқа ереже» (сворачиваемая теория) и «Тұспал» (подсказка без формулы) -->
+                  <div class="prac-helpers-row">
+                    <button id="pracRuleToggleBtn" class="prac-helper-btn prac-rule-btn" type="button" onclick="togglePracticeRule()">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                      <span id="pracRuleBtnLabel">Қысқа ереже</span>
+                      <span id="pracRuleChevron" class="prac-chevron">▾</span>
+                    </button>
+
+                    <button id="pracHintToggleBtn" class="prac-helper-btn prac-hint-btn" type="button" onclick="togglePracticeHint()">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
+                      <span id="pracHintBtnLabel">Тұспал</span>
+                      <span id="pracHintChevron" class="prac-chevron">▾</span>
+                    </button>
+                  </div>
+
+                  <div id="pracRulePanel" class="prac-collapsible-box prac-rule-panel hide">
+                    <div id="pracRuleHeading" class="prac-box-label"></div>
+                    <p id="pracRuleText" style="margin:0;"></p>
+                  </div>
+
+                  <div id="pracHintPanel" class="prac-collapsible-box prac-hint-panel hide">
+                    <div id="pracHintHeading" class="prac-box-label"></div>
+                    <p id="pracHintText" style="margin:0;"></p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- ШАГ 2: Математикалық модель (черновик без спойлера формулы) -->
+              <div class="prac-step-card">
+                <div class="prac-step-hdr">
+                  <span class="prac-step-num">2</span>
+                  <h3 id="pracStep2Title">Математикалық модель</h3>
+                </div>
+                <div class="prac-step-content">
+                  <p id="pracModelPrompt" class="prac-muted-desc"></p>
+                  <input
+                    id="pracModelInput"
+                    type="text"
+                    class="prac-text-input"
+                    oninput="onPracticeModelInput(this.value)"
+                  />
+                  <div id="pracModelNote" class="prac-field-note"></div>
+                </div>
+              </div>
+
+              <!-- ШАГ 3: Есептеу немесе интерактивті график + Жауапты тексеру -->
+              <div class="prac-step-card">
+                <div class="prac-step-hdr">
+                  <span class="prac-step-num">3</span>
+                  <h3 id="pracStep3Title">Есептеу және жауапты тексеру</h3>
+                </div>
+                <div class="prac-step-content">
+
+                  <!-- Интерактивный график (только для задач B и C; экстремум скрыт до открытия решения!) -->
+                  <div id="pracGraphBlock" class="prac-graph-block hide">
+                    <div id="pracDigitalTaskText" class="prac-digital-banner"></div>
+                    <div class="prac-graph-layout">
+                      <div class="prac-canvas-wrap">
+                        <canvas id="pracGraphCanvas"></canvas>
+                      </div>
+                      <div class="prac-graph-controls">
+                        <div class="prac-live-box">
+                          <div id="pracGraphParamLbl" class="prac-live-lbl"></div>
+                          <div id="pracGraphReadout" class="prac-live-val"></div>
+                        </div>
+                        <div class="prac-slider-group">
+                          <input
+                            id="pracSliderInput"
+                            type="range"
+                            class="custom-range prac-touch-range"
+                            oninput="onPracticeSliderChange(this.value)"
+                          />
+                          <div class="prac-slider-bounds">
+                            <span id="pracSliderMin"></span>
+                            <span id="pracSliderMax"></span>
+                          </div>
+                        </div>
+                        <div class="prac-compare-wrap">
+                          <div id="pracCompareLabel" class="prac-compare-label"></div>
+                          <div id="pracCompareBtns" class="prac-compare-btns"></div>
+                          <div id="pracCompareTable" class="prac-compare-table"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Поля для числовых ответов (с единицами измерения рядом) -->
+                  <div id="pracInputsGrid" class="prac-inputs-grid"></div>
+
+                  <!-- Выбор варианта (для задачи A: выбор выгодного поставщика) -->
+                  <div id="pracChoiceBlock" class="prac-choice-block hide"></div>
+
+                  <!-- Кнопки проверки -->
+                  <div class="prac-actions-row">
+                    <button id="pracCheckBtn" type="button" class="prac-btn-primary" onclick="checkPracticeAnswers()">
+                      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                      <span id="pracCheckBtnLabel">Жауапты тексеру</span>
+                    </button>
+                    <button id="pracResetBtn" type="button" class="nav-action-btn" onclick="resetPracticeTask()">
+                      <span id="pracResetBtnLabel">Тазалау</span>
+                    </button>
+                  </div>
+
+                  <div id="pracCheckFeedback" class="prac-feedback-banner hide" role="status" aria-live="polite"></div>
+                </div>
+              </div>
+
+              <!-- ШАГ 4: Кәсіби қорытынды + Шешуін көру (ашылады тек алғашқы жауаптан кейін!) -->
+              <div class="prac-step-card">
+                <div class="prac-step-hdr">
+                  <span class="prac-step-num">4</span>
+                  <h3 id="pracStep4Title">Кәсіби шешім және қорытынды</h3>
+                </div>
+                <div class="prac-step-content">
+                  <label id="pracConclusionQ" for="pracConclusionInput" class="prac-conclusion-q"></label>
+                  <textarea
+                    id="pracConclusionInput"
+                    class="prac-textarea"
+                    rows="3"
+                    oninput="onPracticeConclusionInput(this.value)"
+                  ></textarea>
+                  <div id="pracConclusionNote" class="prac-field-note"></div>
+
+                  <!-- Кнопка «Шешуін көру» (разблокируется после первой проверки ответа) -->
+                  <div class="prac-solution-trigger-wrap">
+                    <button
+                      id="pracSolutionBtn"
+                      type="button"
+                      class="btn-reveal-solution prac-solution-btn"
+                      onclick="togglePracticeSolution()"
+                      disabled
+                    >
+                      <svg id="pracLockIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                      <span id="pracSolutionBtnLabel">Шешуін көру</span>
+                    </button>
+                    <div id="pracSolutionLockHint" class="prac-lock-hint"></div>
+                  </div>
+
+                  <!-- Скрытый изначально «Тексеру кілті» + «Үлгі кәсіби қорытынды» -->
+                  <div id="pracSolutionPanel" class="prac-solution-panel hide">
+                    <div class="prac-key-block">
+                      <h4 id="pracKeyHeading" class="prac-key-heading"></h4>
+                      <ol id="pracSolutionSteps" class="sol-steps"></ol>
+                      <div id="pracSolutionSummary" class="sol-answer-highlight"></div>
+                    </div>
+
+                    <div class="prac-sample-conclusion">
+                      <h4 id="pracSampleHeading"></h4>
+                      <p id="pracSampleText" style="margin:0;"></p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- ШАГ 5: Өзін-өзі тексеру сұрағы (1 вопрос из 3, сразу после задачи) -->
+              <div class="prac-quiz-card">
+                <div class="prac-quiz-hdr">
+                  <div>
+                    <span id="pracQuizBadge" class="tech-tag tag-code">ӨЗІН-ӨЗІ ТЕКСЕРУ</span>
+                    <h3 id="pracQuizTitle" class="prac-quiz-title"></h3>
+                  </div>
+                  <span id="pracQuizNote" class="prac-quiz-note"></span>
+                </div>
+                <p id="pracQuizQuestion" class="prac-quiz-question"></p>
+                <div id="pracQuizOptions" class="prac-quiz-options"></div>
+                <div id="pracQuizFeedback" class="prac-quiz-feedback hide" role="status" aria-live="polite"></div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </section>
+
     </div>
   </main>
 
@@ -394,6 +655,7 @@
 
   <script src="data/images.js"></script>
   <script src="data/tasks.js"></script>
+  <script src="data/practice.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

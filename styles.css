@@ -1521,3 +1521,1148 @@ button {
     flex-direction: column;
   }
 }
+
+
+/* ==========================================================================
+   ГЛАВНАЯ ПАНЕЛЬ РЕЖИМОВ (27 КЕЙСОВ / ӨЗ БЕТІҢШЕ ШЫҒАР)
+   ========================================================================== */
+
+.primary-mode-bar {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.mode-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 20px;
+  border-radius: 7px;
+  border: 2px solid var(--border-strong);
+  background: var(--paper-card);
+  color: var(--ink-900);
+  font-size: 14.5px;
+  font-weight: 800;
+  transition: transform 0.14s ease, box-shadow 0.14s ease, background 0.14s ease, color 0.14s ease;
+}
+
+.mode-nav-btn:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0 rgba(8, 61, 48, 0.16);
+}
+
+.mode-nav-btn.active {
+  background: var(--forest-900);
+  color: #ffffff;
+  box-shadow: 4px 4px 0 rgba(8, 61, 48, 0.22);
+}
+
+.mode-practice-cta {
+  border-color: var(--amber-600);
+  background: linear-gradient(135deg, #fffaf0 0%, #fdf1cf 100%);
+  color: var(--forest-950);
+}
+
+.mode-practice-cta.active {
+  background: var(--forest-900);
+  border-color: var(--forest-900);
+  color: #ffffff;
+}
+
+.mode-cta-badge {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: var(--amber-500);
+  color: var(--forest-950);
+}
+
+/* ==========================================================================
+   РАЗДЕЛ «ӨЗ БЕТІҢШЕ ШЫҒАР / РЕШИ САМ» — КАТАЛОГ 3 ЗАДАЧ
+   ========================================================================== */
+
+.practice-intro-banner {
+  background: var(--paper-card);
+  border: 1.5px solid var(--border-strong);
+  border-left: 6px solid var(--amber-500);
+  border-radius: 8px;
+  padding: 18px 22px;
+  margin-bottom: 18px;
+  box-shadow: 4px 4px 0 rgba(8, 61, 48, 0.12);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.practice-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--forest-700);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.practice-intro-title {
+  margin: 0 0 6px;
+  font-size: clamp(20px, 2.6vw, 28px);
+  font-weight: 800;
+  color: var(--ink-900);
+}
+
+.practice-intro-lead {
+  margin: 0;
+  color: var(--ink-700);
+  font-size: 14px;
+  max-width: 680px;
+}
+
+.practice-flow-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  align-items: center;
+}
+
+.flow-chip {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 5px 10px;
+  border-radius: 5px;
+  background: var(--forest-50);
+  border: 1px solid var(--forest-100);
+  color: var(--forest-900);
+}
+
+.flow-arrow {
+  color: var(--ink-500);
+  font-weight: 800;
+}
+
+.practice-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.prac-overview-card {
+  background: var(--paper-card);
+  border: 1.5px solid var(--border-line);
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  min-width: 0;
+  transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.prac-overview-card:hover {
+  transform: translate(-2px, -2px);
+  border-color: var(--forest-800);
+  box-shadow: 5px 5px 0 rgba(8, 61, 48, 0.16);
+}
+
+.prac-card-diagram-box {
+  background: #f7fcfe;
+  padding: 10px;
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.prac-card-diagram-box img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.prac-card-body {
+  padding: 14px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 8px;
+}
+
+.prac-card-job {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--forest-700);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.prac-card-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--ink-900);
+  line-height: 1.25;
+}
+
+.prac-card-desc {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--ink-700);
+  flex: 1;
+}
+
+.prac-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.prac-feature-tag {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: var(--paper-bg);
+  border: 1px solid var(--border-line);
+  color: var(--ink-700);
+}
+
+.prac-card-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--border-line);
+  margin-top: 4px;
+}
+
+.prac-status-pill {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.prac-status-new {
+  background: var(--paper-bg);
+  color: var(--ink-500);
+  border: 1px solid var(--border-line);
+}
+
+.prac-status-tried {
+  background: var(--amber-100);
+  color: #8a5600;
+  border: 1px solid var(--amber-500);
+}
+
+.prac-status-done {
+  background: var(--lime-100);
+  color: var(--lime-700);
+  border: 1px solid #9bd891;
+}
+
+/* ==========================================================================
+   РАБОЧЕЕ ОКНО ЗАДАЧИ «ӨЗ БЕТІҢШЕ ШЫҒАР»
+   ========================================================================== */
+
+.practice-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.prac-quick-switcher {
+  display: inline-flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.prac-switch-pill {
+  border: 1.5px solid var(--border-line);
+  background: var(--paper-card);
+  color: var(--ink-700);
+  padding: 7px 13px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.prac-switch-pill:hover {
+  border-color: var(--forest-700);
+  background: var(--forest-50);
+}
+
+.prac-switch-pill.active {
+  background: var(--forest-900);
+  border-color: var(--forest-900);
+  color: #ffffff;
+}
+
+.practice-sheet {
+  width: 100%;
+  max-width: 100%;
+  background: var(--paper-card);
+  border: 2px solid var(--border-strong);
+  border-radius: 10px;
+  box-shadow: 5px 5px 0 rgba(8, 61, 48, 0.14);
+  overflow: hidden;
+}
+
+/* Индикатор 4 шагов */
+.practice-stepper {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  background: #f4f8f6;
+  border-bottom: 1.5px solid var(--border-line);
+}
+
+.stepper-item {
+  padding: 9px 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink-700);
+  border-right: 1px solid var(--border-soft);
+}
+
+.stepper-item:last-child {
+  border-right: 0;
+}
+
+.stepper-item.done {
+  background: #e9f6ec;
+  color: var(--forest-900);
+}
+
+.stepper-dot {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--forest-800);
+  color: #ffffff;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.stepper-item.done .stepper-dot {
+  background: var(--lime-600);
+}
+
+.practice-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.prac-step-card {
+  border: 1.5px solid var(--border-line);
+  border-radius: 8px;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.prac-step-hdr {
+  background: #dff0e8;
+  border-bottom: 1.5px solid #bed9cd;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.prac-step-num {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--forest-900);
+  color: var(--amber-400);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.prac-step-hdr h3 {
+  margin: 0;
+  font-size: 15.5px;
+  font-weight: 800;
+  color: var(--forest-950);
+}
+
+.prac-step-content {
+  padding: 16px 18px;
+}
+
+.prac-problem-text {
+  margin: 0 0 12px;
+  font-size: 15.5px;
+  line-height: 1.62;
+  color: var(--ink-900);
+}
+
+.prac-goal-box {
+  background: var(--forest-50);
+  border-left: 4px solid var(--forest-700);
+  border-radius: 4px;
+  padding: 10px 14px;
+  font-size: 14.5px;
+  color: var(--forest-950);
+  margin-bottom: 16px;
+}
+
+.prac-diagram-figure {
+  margin: 0 auto 16px;
+  max-width: 720px;
+  background: #f7fcfe;
+  border: 1px solid #c5dce5;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+.prac-diagram-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+}
+
+/* Кнопки «Қысқа ереже» и «Тұспал» */
+.prac-helpers-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.prac-helper-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 15px;
+  border-radius: 6px;
+  font-size: 13.5px;
+  font-weight: 700;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.prac-rule-btn {
+  border: 1.5px solid #9cc2d9;
+  background: #edf7fc;
+  color: #0e4a69;
+}
+
+.prac-rule-btn:hover,
+.prac-rule-btn.open {
+  background: #d8eef9;
+  border-color: #0e4a69;
+}
+
+.prac-hint-btn {
+  border: 1.5px solid var(--amber-600);
+  background: #fff9e8;
+  color: #875300;
+}
+
+.prac-hint-btn:hover,
+.prac-hint-btn.open {
+  background: var(--amber-100);
+}
+
+.prac-chevron {
+  font-size: 12px;
+  transition: transform 0.15s;
+}
+
+.prac-helper-btn.open .prac-chevron {
+  transform: rotate(180deg);
+}
+
+.prac-collapsible-box {
+  margin-top: 12px;
+  padding: 12px 15px;
+  border-radius: 6px;
+  font-size: 14.2px;
+  line-height: 1.55;
+}
+
+.prac-rule-panel {
+  background: #f0f8fc;
+  border: 1px solid #b5d5e7;
+  border-left: 4px solid #0e6388;
+  color: #103549;
+}
+
+.prac-hint-panel {
+  background: #fffaf0;
+  border: 1px solid #ecc676;
+  border-left: 4px solid var(--amber-600);
+  color: #4d3200;
+}
+
+.prac-box-label {
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 4px;
+}
+
+.prac-muted-desc {
+  margin: 0 0 10px;
+  font-size: 14.2px;
+  color: var(--ink-700);
+}
+
+.prac-text-input,
+.prac-textarea {
+  width: 100%;
+  padding: 10px 13px;
+  border: 1.5px solid var(--border-line);
+  border-radius: 6px;
+  background: #fafcfb;
+  color: var(--ink-900);
+  font-size: 14.5px;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.prac-text-input:focus,
+.prac-textarea:focus {
+  outline: none;
+  border-color: var(--forest-700);
+  background: #ffffff;
+}
+
+.prac-textarea {
+  resize: vertical;
+  min-height: 84px;
+}
+
+.prac-field-note {
+  margin-top: 6px;
+  font-size: 12.2px;
+  color: var(--ink-500);
+}
+
+/* Интерактивный график в задачах B и C */
+.prac-graph-block {
+  background: #f8fbf9;
+  border: 1.5px solid #c6dcd2;
+  border-radius: 8px;
+  padding: 14px;
+  margin-bottom: 18px;
+}
+
+.prac-digital-banner {
+  background: #e6f4ee;
+  border-left: 4px solid var(--forest-700);
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 13.8px;
+  font-weight: 700;
+  color: var(--forest-950);
+  margin-bottom: 12px;
+}
+
+.prac-graph-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.9fr);
+  gap: 16px;
+  align-items: stretch;
+}
+
+.prac-canvas-wrap {
+  background: #ffffff;
+  border: 1px solid #c5d9d0;
+  border-radius: 6px;
+  padding: 10px;
+  min-width: 0;
+}
+
+.prac-canvas-wrap canvas {
+  width: 100%;
+  height: 250px;
+  display: block;
+}
+
+.prac-graph-controls {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  min-width: 0;
+}
+
+.prac-live-box {
+  background: var(--forest-900);
+  color: #ffffff;
+  border-radius: 6px;
+  padding: 10px 14px;
+}
+
+.prac-live-lbl {
+  font-size: 11.5px;
+  color: #a8cfc1;
+  margin-bottom: 2px;
+}
+
+.prac-live-val {
+  font-family: var(--font-mono);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--amber-400);
+}
+
+.prac-slider-group {
+  background: #ffffff;
+  border: 1px solid var(--border-line);
+  border-radius: 6px;
+  padding: 12px;
+}
+
+.prac-touch-range {
+  height: 10px;
+}
+
+.prac-slider-bounds {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--ink-500);
+  margin-top: 6px;
+}
+
+.prac-compare-wrap {
+  background: #ffffff;
+  border: 1px solid var(--border-line);
+  border-radius: 6px;
+  padding: 10px 12px;
+}
+
+.prac-compare-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink-700);
+  margin-bottom: 7px;
+}
+
+.prac-compare-btns {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.prac-compare-btn {
+  flex: 1;
+  min-width: 74px;
+  border: 1.5px solid var(--border-line);
+  background: var(--paper-bg);
+  color: var(--ink-900);
+  padding: 6px 8px;
+  border-radius: 5px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.prac-compare-btn:hover,
+.prac-compare-btn.active {
+  background: var(--forest-800);
+  border-color: var(--forest-800);
+  color: #ffffff;
+}
+
+.prac-compare-table {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.prac-cmp-cell {
+  background: #f5faf7;
+  border: 1px solid var(--border-soft);
+  border-radius: 4px;
+  padding: 6px 5px;
+  text-align: center;
+  font-family: var(--font-mono);
+}
+
+.prac-cmp-cell.visited {
+  background: var(--amber-100);
+  border-color: var(--amber-500);
+}
+
+.prac-cmp-x {
+  font-size: 11px;
+  color: var(--ink-500);
+}
+
+.prac-cmp-y {
+  font-size: 12.5px;
+  font-weight: 800;
+  color: var(--forest-950);
+  margin-top: 2px;
+}
+
+/* Поля ввода ответов с единицами измерения рядом */
+.prac-inputs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.prac-input-item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.prac-input-label {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--ink-900);
+}
+
+.unit-input-group {
+  display: flex;
+  align-items: stretch;
+  border: 1.5px solid var(--border-line);
+  border-radius: 6px;
+  overflow: hidden;
+  background: #ffffff;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.unit-input-group:focus-within {
+  border-color: var(--forest-700);
+  box-shadow: 0 0 0 3px rgba(15, 106, 85, 0.12);
+}
+
+.unit-input-group.state-ok {
+  border-color: var(--lime-600);
+  background: #f3fbf1;
+}
+
+.unit-input-group.state-err {
+  border-color: var(--crimson-600);
+  background: #fff5f5;
+}
+
+.unit-input-field {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  padding: 10px 12px;
+  font-family: var(--font-mono);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink-900);
+}
+
+.unit-input-field:focus {
+  outline: none;
+}
+
+.unit-addon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 13px;
+  background: var(--forest-50);
+  border-left: 1.5px solid var(--border-line);
+  font-family: var(--font-mono);
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--forest-900);
+  white-space: nowrap;
+}
+
+.field-status-msg {
+  font-size: 12px;
+  font-weight: 700;
+  min-height: 17px;
+}
+
+.field-status-msg.ok {
+  color: var(--lime-700);
+}
+
+.field-status-msg.err {
+  color: var(--crimson-600);
+}
+
+/* Выбор поставщика (для задачи A) */
+.prac-choice-block {
+  margin-bottom: 14px;
+}
+
+.prac-choice-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.prac-choice-btn {
+  text-align: left;
+  padding: 10px 13px;
+  border: 1.5px solid var(--border-line);
+  border-radius: 6px;
+  background: #fafcfb;
+  color: var(--ink-900);
+  font-size: 13.5px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.prac-choice-btn.selected {
+  border-color: var(--forest-800);
+  background: var(--forest-50);
+  font-weight: 700;
+}
+
+.prac-choice-btn.state-ok {
+  border-color: var(--lime-600);
+  background: var(--lime-100);
+  color: var(--lime-700);
+}
+
+.prac-choice-btn.state-err {
+  border-color: var(--crimson-600);
+  background: var(--crimson-100);
+  color: var(--crimson-600);
+}
+
+.prac-actions-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.prac-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 22px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--forest-800);
+  color: #ffffff;
+  font-size: 14.5px;
+  font-weight: 800;
+  transition: background 0.15s;
+}
+
+.prac-btn-primary:hover {
+  background: var(--forest-700);
+}
+
+.prac-feedback-banner {
+  margin-top: 12px;
+  padding: 11px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.prac-feedback-banner.ok {
+  background: var(--lime-100);
+  border: 1.5px solid #8bd080;
+  color: var(--lime-700);
+}
+
+.prac-feedback-banner.warn {
+  background: var(--amber-100);
+  border: 1.5px solid var(--amber-500);
+  color: #7c4d00;
+}
+
+.prac-feedback-banner.err {
+  background: var(--crimson-100);
+  border: 1.5px solid #f09595;
+  color: var(--crimson-600);
+}
+
+/* Шаг 4: Кәсіби қорытынды и разблокировка решения */
+.prac-conclusion-q {
+  display: block;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink-900);
+  margin-bottom: 8px;
+}
+
+.prac-solution-trigger-wrap {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px dashed var(--border-line);
+}
+
+.prac-solution-btn:disabled {
+  background: #dfe7e3;
+  border-color: #c2d0ca;
+  color: #6b7f78;
+  cursor: not-allowed;
+}
+
+.prac-lock-hint {
+  margin-top: 7px;
+  font-size: 12.5px;
+  color: var(--ink-500);
+  text-align: center;
+}
+
+.prac-solution-panel {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.85fr);
+  gap: 16px;
+}
+
+.prac-key-block {
+  background: #f8fbf9;
+  border: 1.5px solid #bed9cd;
+  border-radius: 8px;
+  padding: 15px 16px;
+}
+
+.prac-key-heading {
+  margin: 0 0 10px;
+  font-size: 14.5px;
+  font-weight: 800;
+  color: var(--forest-900);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.prac-sample-conclusion {
+  background: var(--forest-900);
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 16px 18px;
+  font-size: 14.2px;
+  line-height: 1.58;
+}
+
+.prac-sample-conclusion h4 {
+  margin: 0 0 8px;
+  font-size: 14.5px;
+  font-weight: 800;
+  color: var(--amber-400);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+/* Мини-тест для самопроверки */
+.prac-quiz-card {
+  background: var(--paper-warm);
+  border: 2px solid var(--amber-500);
+  border-radius: 8px;
+  padding: 16px 18px;
+}
+
+.prac-quiz-hdr {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.prac-quiz-title {
+  margin: 6px 0 0;
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--ink-900);
+}
+
+.prac-quiz-note {
+  font-size: 12px;
+  color: var(--ink-500);
+  font-weight: 600;
+}
+
+.prac-quiz-question {
+  margin: 0 0 12px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink-900);
+}
+
+.prac-quiz-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.prac-quiz-opt {
+  text-align: left;
+  border: 1.5px solid #dfc585;
+  background: #ffffff;
+  color: var(--ink-900);
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  transition: background 0.14s, border-color 0.14s;
+}
+
+.prac-quiz-opt:hover {
+  background: #fff9e8;
+  border-color: var(--amber-600);
+}
+
+.prac-quiz-opt-key {
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  background: var(--forest-50);
+  border: 1px solid var(--border-line);
+  color: var(--forest-900);
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.prac-quiz-opt.is-correct {
+  background: var(--lime-100);
+  border-color: var(--lime-600);
+  color: var(--lime-700);
+}
+
+.prac-quiz-opt.is-correct .prac-quiz-opt-key {
+  background: var(--lime-600);
+  border-color: var(--lime-600);
+  color: #ffffff;
+}
+
+.prac-quiz-opt.is-wrong {
+  background: var(--crimson-100);
+  border-color: var(--crimson-600);
+  color: var(--crimson-600);
+}
+
+.prac-quiz-opt.is-wrong .prac-quiz-opt-key {
+  background: var(--crimson-600);
+  border-color: var(--crimson-600);
+  color: #ffffff;
+}
+
+.prac-quiz-feedback {
+  margin-top: 12px;
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.prac-quiz-feedback.ok {
+  background: var(--lime-100);
+  border: 1px solid #8bd080;
+  color: var(--lime-700);
+}
+
+.prac-quiz-feedback.err {
+  background: #fff3d6;
+  border: 1px solid var(--amber-500);
+  color: #6b4100;
+}
+
+/* Мобильная адаптация раздела «Өз бетіңше шығар» */
+@media (max-width: 980px) {
+  .practice-cards-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .prac-graph-layout,
+  .prac-solution-panel {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 720px) {
+  .practice-stepper {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .stepper-item {
+    border-bottom: 1px solid var(--border-soft);
+  }
+  .prac-choice-options {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .primary-mode-bar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+  .mode-nav-btn {
+    justify-content: center;
+    width: 100%;
+  }
+  .practice-body {
+    padding: 12px;
+    gap: 14px;
+  }
+  .prac-step-content {
+    padding: 13px;
+  }
+  .prac-helpers-row,
+  .prac-actions-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .prac-helper-btn,
+  .prac-btn-primary,
+  .prac-actions-row .nav-action-btn {
+    width: 100%;
+    justify-content: center;
+  }
+  .prac-canvas-wrap canvas {
+    height: 225px;
+  }
+  .prac-compare-btn {
+    min-width: 0;
+    padding: 6px 5px;
+    font-size: 11px;
+  }
+}

@@ -92,6 +92,60 @@ const UI_TEXT = {
     colTitle: "Есептің тақырыбы",
     colTopic: "Математикалық аппарат",
 
+    modeCatalogLabel: "27 өндірістік кейс",
+    modePracticeLabel: "Өз бетіңше шығар",
+    modePracticeBadge: "A · B · C · 3 есеп",
+
+    pracIntroEyebrow: "ӨЗІНДІК ПРАКТИКУМ · 1-КЕЗЕҢ",
+    pracIntroTitle: "Өз бетіңше шығар",
+    pracIntroLead: "Алдымен есепті өзің зерттеп, сандық жауабыңды тексер. «Шешуін көру» батырмасы алғашқы жауап енгізілгеннен кейін ғана ашылады.",
+    pracFlow1: "1. Есептің шарты",
+    pracFlow2: "2. Математикалық модель",
+    pracFlow3: "3. Есептеу / График",
+    pracFlow4: "4. Кәсіби шешім",
+    pracStartBtn: "Шығаруды бастау →",
+    pracContinueBtn: "Жалғастыру →",
+    pracStatusNew: "Басталмаған",
+    pracStatusTried: "Тексерілді",
+    pracStatusDone: "Дұрыс шешілді",
+    pracTagGraph: "Интерактивті график",
+    pracTagRule: "Қысқа ереже",
+    pracTagQuiz: "Өзін-өзі тексеру",
+
+    pracBackList: "← Өздік есептер тізіміне",
+    pracBannerPrefix: "ӨЗ БЕТІҢШЕ ШЫҒАР",
+    pracStep1Title: "Есептің шарты және сызба",
+    pracGoalLabel: "Өз бетіңше орында: ",
+    pracRuleBtn: "Қысқа ереже",
+    pracHintBtn: "Тұспал",
+    pracHintHeading: "Тұспал (бағыт):",
+    pracStep2Title: "Математикалық модель",
+    pracModelNote: "Бұл өріс өз жазбаң үшін — сайт оны автоматты бағаламайды.",
+    pracStep3TitleCalc: "Есептеу және жауапты тексеру",
+    pracStep3TitleGraph: "Интерактивті график және жауапты тексеру",
+    pracCompareLabel: "Графиктегі бақылау нүктелерін салыстыр:",
+    pracCheckBtn: "Жауапты тексеру",
+    pracResetBtn: "Қайта бастау",
+    pracFieldOk: "✓ Дұрыс",
+    pracFieldErr: "✕ Қайта есептеп көр",
+    pracFieldEmpty: "Сан енгізіңіз",
+    pracNeedInputMsg: "Алдымен кем дегенде бір өріске жауап енгізіп, қайта тексеріңіз.",
+    pracAllOkMsg: "Өте жақсы! Барлық сандық жауаптар дұрыс. Енді кәсіби қорытындыңды жазып, шешуімен салыстыра аласың.",
+    pracPartialMsg: "Тексерілді: {ok} / {total} дұрыс. Қате өрістерді түзетіп көр немесе төменде «Шешуін көру» арқылы кілтті аш.",
+    pracStep4Title: "Кәсіби шешім және қорытынды",
+    pracConclusionNote: "Бұл өріс автоматты бағаланбайды. Үлгі кәсіби қорытынды төменде шешуімен бірге ашылады.",
+    pracSolShow: "Шешуін көру (Тексеру кілті)",
+    pracSolHide: "Шешуін жасыру",
+    pracSolLockHint: "«Шешуін көру» батырмасы алғашқы жауап тексерілгеннен кейін ашылады.",
+    pracSolUnlockedHint: "Шешуі мен үлгі кәсіби қорытынды ашылуға дайын.",
+    pracKeyHeading: "Тексеру кілті және толық шешуі",
+    pracSampleHeading: "Үлгі кәсіби қорытынды",
+    pracQuizBadge: "ӨЗІН-ӨЗІ ТЕКСЕРУ",
+    pracQuizTitle: "Бекіту сұрағы",
+    pracQuizNote: "Жаттығу сұрағы · серверге сақталмайды",
+    pracQuizRight: "Дұрыс!",
+    pracQuizWrong: "Қате. Дұрыс жауап:",
+
     footerNote: "«Математика және мамандық әлемі» — 10–11 сыныптарға арналған интерактивті білім беру жобасы. Барлық модельдер мен есептер оқу бағдарламасына сәйкес құрастырылған."
   },
   ru: {
@@ -175,12 +229,67 @@ const UI_TEXT = {
     colTitle: "Название задачи",
     colTopic: "Математический аппарат",
 
+    modeCatalogLabel: "27 прикладных кейсов",
+    modePracticeLabel: "Реши сам",
+    modePracticeBadge: "A · B · C · 3 задачи",
+
+    pracIntroEyebrow: "САМОСТОЯТЕЛЬНЫЙ ПРАКТИКУМ · 1-Й ЭТАП",
+    pracIntroTitle: "Реши сам",
+    pracIntroLead: "Сначала разбери задачу самостоятельно и проверь числовой ответ. Кнопка «Посмотреть решение» откроется только после первой проверки ответа.",
+    pracFlow1: "1. Условие задачи",
+    pracFlow2: "2. Математическая модель",
+    pracFlow3: "3. Расчёт / График",
+    pracFlow4: "4. Профессиональный вывод",
+    pracStartBtn: "Начать решение →",
+    pracContinueBtn: "Продолжить →",
+    pracStatusNew: "Не начато",
+    pracStatusTried: "Проверено",
+    pracStatusDone: "Решено верно",
+    pracTagGraph: "Интерактивный график",
+    pracTagRule: "Краткое правило",
+    pracTagQuiz: "Самопроверка",
+
+    pracBackList: "← К списку задач практикума",
+    pracBannerPrefix: "РЕШИ САМ",
+    pracStep1Title: "Условие задачи и чертёж",
+    pracGoalLabel: "Выполни самостоятельно: ",
+    pracRuleBtn: "Краткое правило",
+    pracHintBtn: "Подсказка",
+    pracHintHeading: "Подсказка (направление):",
+    pracStep2Title: "Математическая модель",
+    pracModelNote: "Поле-черновик для себя — сайт не оценивает его автоматически.",
+    pracStep3TitleCalc: "Вычисления и проверка ответа",
+    pracStep3TitleGraph: "Интерактивный график и проверка ответа",
+    pracCompareLabel: "Сравни значения в контрольных точках графика:",
+    pracCheckBtn: "Проверить ответ",
+    pracResetBtn: "Очистить",
+    pracFieldOk: "✓ Верно",
+    pracFieldErr: "✕ Перепроверь расчёт",
+    pracFieldEmpty: "Введите число",
+    pracNeedInputMsg: "Сначала введите ответ хотя бы в одно поле, затем нажмите «Проверить ответ».",
+    pracAllOkMsg: "Отлично! Все числовые ответы верны. Запиши профессиональный вывод и сверься с ключом решения.",
+    pracPartialMsg: "Проверено: {ok} из {total} верно. Попробуй исправить ошибки или открой решение ниже.",
+    pracStep4Title: "Профессиональное решение и вывод",
+    pracConclusionNote: "Это поле не оценивается автоматически. Образец профессионального вывода откроется вместе с решением.",
+    pracSolShow: "Посмотреть решение (Ключ проверки)",
+    pracSolHide: "Скрыть решение",
+    pracSolLockHint: "Кнопка «Посмотреть решение» станет доступна после первой проверки ответа.",
+    pracSolUnlockedHint: "Ключ проверки и образец профессионального вывода готовы к просмотру.",
+    pracKeyHeading: "Ключ проверки и полное решение",
+    pracSampleHeading: "Образец профессионального вывода",
+    pracQuizBadge: "САМОПРОВЕРКА",
+    pracQuizTitle: "Вопрос для закрепления",
+    pracQuizNote: "Тренировочный вопрос · на сервер не отправляется",
+    pracQuizRight: "Верно!",
+    pracQuizWrong: "Неверно. Правильный ответ:",
+
     footerNote: "«Математика и мир профессий» — интерактивный образовательный ресурс для учеников 10–11 классов и учителей математики."
   }
 };
 
 const state = {
   lang: "kk",
+  mode: "catalog", // "catalog" | "practice"
   subject: "all",
   level: "all",
   grade: "all",
@@ -193,7 +302,9 @@ const state = {
   rotPitch: 0.42,
   isDragging3D: false,
   dragStartX: 0,
-  dragStartY: 0
+  dragStartY: 0,
+  currentPracticeId: null,
+  practiceState: {}
 };
 
 const $ = (id) => document.getElementById(id);
@@ -409,11 +520,50 @@ function initApp() {
   }
 
   window.addEventListener("resize", () => {
-    if (state.currentTaskId) updateAllTaskVisuals();
+    if (state.mode === "catalog" && state.currentTaskId) {
+      updateAllTaskVisuals();
+    } else if (state.mode === "practice" && state.currentPracticeId) {
+      const pTask = (window.PRACTICE_TASKS || []).find(x => x.id === state.currentPracticeId);
+      if (pTask && pTask.hasGraph) drawPracticeGraph(pTask);
+    }
+  });
+
+  // Поддержка прямых ссылок вида #practice или #practice/prac-b
+  applyHashRoute();
+  window.addEventListener("hashchange", () => {
+    applyHashRoute();
+    renderApp();
   });
 
   renderApp();
 }
+
+function applyHashRoute() {
+  const h = (window.location.hash || "").replace(/^#/, "").trim();
+  if (h === "practice") {
+    state.mode = "practice";
+    state.currentPracticeId = null;
+  } else if (h.startsWith("practice/")) {
+    const pid = h.slice("practice/".length);
+    if ((window.PRACTICE_TASKS || []).some(x => x.id === pid)) {
+      state.mode = "practice";
+      state.currentPracticeId = pid;
+    }
+  }
+}
+
+window.switchAppMode = function(mode) {
+  state.mode = mode;
+  if (mode === "catalog") {
+    state.currentTaskId = null;
+    try { history.replaceState(null, "", "#"); } catch (e) {}
+  } else if (mode === "practice") {
+    state.currentPracticeId = null;
+    try { history.replaceState(null, "", "#practice"); } catch (e) {}
+  }
+  renderApp();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+};
 
 window.setLanguage = function(lang) {
   state.lang = lang;
@@ -539,13 +689,25 @@ function renderApp() {
   $("matrixToggleBtn").textContent = t.matrixBtn;
   $("footerNoteText").textContent = t.footerNote;
 
+  // Главная панель режимов (27 кейсов / Өз бетіңше шығар)
+  $("modeCatalogLabel").textContent = t.modeCatalogLabel;
+  $("modePracticeLabel").textContent = t.modePracticeLabel;
+  $("modePracticeBadge").textContent = t.modePracticeBadge;
+  $("modeCatalogBtn").classList.toggle("active", state.mode === "catalog");
+  $("modePracticeBtn").classList.toggle("active", state.mode === "practice");
+
   renderMatrixTable();
 
-  const inDetail = Boolean(state.currentTaskId);
-  $("catalogSection").classList.toggle("hide", inDetail);
-  $("posterSection").classList.toggle("hide", !inDetail);
+  const isPractice = state.mode === "practice";
+  const inDetail = !isPractice && Boolean(state.currentTaskId);
 
-  if (inDetail) {
+  $("catalogSection").classList.toggle("hide", isPractice || inDetail);
+  $("posterSection").classList.toggle("hide", isPractice || !inDetail);
+  $("practiceSection").classList.toggle("hide", !isPractice);
+
+  if (isPractice) {
+    renderPracticeSection();
+  } else if (inDetail) {
     renderPosterDetail();
   } else {
     renderCatalogGrid();
@@ -1656,5 +1818,795 @@ function renderParameterTable(task, currentX) {
     </tr>
   `;
 }
+
+// ============================================================================
+// РАЗДЕЛ «ӨЗ БЕТІҢШЕ ШЫҒАР / РЕШИ САМ» (3 САМОСТОЯТЕЛЬНЫЕ ЗАДАЧИ A, B, C)
+// ============================================================================
+
+function escapeAttr(str) {
+  return String(str ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/"/g, "&quot;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;");
+}
+
+function parseFlexibleNumber(raw) {
+  if (raw === null || raw === undefined) return NaN;
+  const cleaned = String(raw)
+    .trim()
+    .replace(/[\s\u00A0\u202F]/g, "")
+    .replace(/,/g, ".");
+  if (!cleaned) return NaN;
+  if (!/^[+-]?\d+(\.\d+)?$/.test(cleaned)) return NaN;
+  return Number(cleaned);
+}
+
+function getPracticeState(task) {
+  if (!state.practiceState[task.id]) {
+    state.practiceState[task.id] = {
+      ruleOpen: false,
+      hintOpen: false,
+      modelText: "",
+      values: {},
+      choiceValue: "",
+      fieldResults: {},
+      choiceResult: null,
+      hasAttempted: false,
+      allCorrect: false,
+      lastCheckSummary: null,
+      conclusionText: "",
+      solutionOpen: false,
+      sliderX: task.hasGraph ? task.graph.initialValue : 0,
+      visitedCompare: {},
+      quizChoice: null
+    };
+  }
+  return state.practiceState[task.id];
+}
+
+function renderPracticeSection() {
+  const inTask = Boolean(state.currentPracticeId);
+  $("practiceListView").classList.toggle("hide", inTask);
+  $("practiceTaskView").classList.toggle("hide", !inTask);
+
+  if (inTask) {
+    renderPracticeTask();
+  } else {
+    renderPracticeList();
+  }
+}
+
+function renderPracticeList() {
+  const t = UI_TEXT[state.lang];
+  const tasks = window.PRACTICE_TASKS || [];
+
+  $("pracIntroEyebrow").textContent = t.pracIntroEyebrow;
+  $("pracIntroTitle").textContent = t.pracIntroTitle;
+  $("pracIntroLead").textContent = t.pracIntroLead;
+
+  $("pracFlowChips").innerHTML = `
+    <span class="flow-chip">${t.pracFlow1}</span>
+    <span class="flow-arrow">→</span>
+    <span class="flow-chip">${t.pracFlow2}</span>
+    <span class="flow-arrow">→</span>
+    <span class="flow-chip">${t.pracFlow3}</span>
+    <span class="flow-arrow">→</span>
+    <span class="flow-chip">${t.pracFlow4}</span>
+  `;
+
+  $("practiceCardsGrid").innerHTML = tasks.map((task) => {
+    const loc = task[state.lang];
+    const ps = getPracticeState(task);
+    let statusClass = "prac-status-new";
+    let statusText = t.pracStatusNew;
+    let ctaText = t.pracStartBtn;
+    if (ps.allCorrect) {
+      statusClass = "prac-status-done";
+      statusText = t.pracStatusDone;
+      ctaText = t.pracContinueBtn;
+    } else if (ps.hasAttempted || ps.quizChoice) {
+      statusClass = "prac-status-tried";
+      statusText = t.pracStatusTried;
+      ctaText = t.pracContinueBtn;
+    }
+
+    return `
+      <article class="prac-overview-card" tabindex="0" role="button"
+        onclick="openPracticeTask('${task.id}')"
+        onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openPracticeTask('${task.id}')}">
+        <div class="wb-card-topbar">
+          <div class="wb-card-subject">
+            <span class="tech-tag tag-level-${task.level}" style="padding:2px 7px;">${getLevelTagText(task.level)}</span>
+          </div>
+          <div class="wb-card-grade">${task.grade}${t.gradeSuffix}</div>
+        </div>
+
+        <div class="prac-card-diagram-box">
+          <img
+            src="${task.diagramSvg}"
+            onerror="this.onerror=null;this.src='${task.diagramPng}';"
+            alt="${escapeAttr(loc.diagramAlt)}"
+          />
+        </div>
+
+        <div class="prac-card-body">
+          <div class="prac-card-job">${loc.job}</div>
+          <h3 class="prac-card-title">${loc.title}</h3>
+          <p class="prac-card-desc">${loc.shortDesc}</p>
+          <div class="prac-card-tags">
+            ${task.hasGraph ? `<span class="prac-feature-tag">${t.pracTagGraph}</span>` : ""}
+            <span class="prac-feature-tag">${t.pracTagRule}</span>
+            <span class="prac-feature-tag">${t.pracTagQuiz}</span>
+          </div>
+          <div class="prac-card-foot">
+            <span class="prac-status-pill ${statusClass}">${statusText}</span>
+            <span class="wb-open-link">${ctaText}</span>
+          </div>
+        </div>
+      </article>
+    `;
+  }).join("");
+}
+
+window.openPracticeTask = function(taskId) {
+  const tasks = window.PRACTICE_TASKS || [];
+  if (!tasks.some(x => x.id === taskId)) return;
+  state.mode = "practice";
+  state.currentPracticeId = taskId;
+  try { history.replaceState(null, "", `#practice/${taskId}`); } catch (e) {}
+  renderApp();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+};
+
+window.closePracticeTask = function() {
+  state.currentPracticeId = null;
+  try { history.replaceState(null, "", "#practice"); } catch (e) {}
+  renderApp();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+};
+
+function getCurrentPracticeTask() {
+  return (window.PRACTICE_TASKS || []).find(x => x.id === state.currentPracticeId) || null;
+}
+
+function renderPracticeTask() {
+  const task = getCurrentPracticeTask();
+  if (!task) return;
+
+  const t = UI_TEXT[state.lang];
+  const loc = task[state.lang];
+  const ps = getPracticeState(task);
+
+  $("pracBackListBtn").textContent = t.pracBackList;
+
+  // Быстрый переключатель A / B / C
+  $("pracQuickSwitcher").innerHTML = (window.PRACTICE_TASKS || []).map((item) => {
+    const active = item.id === task.id ? "active" : "";
+    return `
+      <button type="button" class="prac-switch-pill ${active}" onclick="openPracticeTask('${item.id}')">
+        <span class="lvl-indicator lvl-${item.level}"></span>
+        <span>${item.level} · ${item.grade}${t.gradeSuffix}</span>
+      </button>
+    `;
+  }).join("");
+
+  // Шапка задачи
+  $("pracBannerTitle").textContent = `${t.pracBannerPrefix} • ${getLevelTagText(task.level)}`;
+  $("pracGradeFlag").textContent = `${task.grade}${t.gradeSuffix}`;
+  $("pracJobBadge").textContent = `${t.jobLabel} ${loc.job}`;
+  $("pracTaskHeading").textContent = loc.title;
+  $("pracMetaBadges").innerHTML = `
+    <span class="tech-tag tag-level-${task.level}">${getLevelTagText(task.level)}</span>
+    <span class="tech-tag tag-grade">${task.grade}${t.gradeSuffix}</span>
+  `;
+
+  // Полоса прогресса 4 шагов
+  const step2Done = ps.modelText.trim().length > 0;
+  const step3Done = ps.hasAttempted;
+  const step4Done = ps.conclusionText.trim().length > 0 || ps.solutionOpen;
+  $("pracStepperBar").innerHTML = `
+    <div class="stepper-item done"><span class="stepper-dot">1</span><span>${t.pracFlow1.replace(/^1\.\s*/, "")}</span></div>
+    <div class="stepper-item ${step2Done ? "done" : ""}"><span class="stepper-dot">2</span><span>${t.pracFlow2.replace(/^2\.\s*/, "")}</span></div>
+    <div class="stepper-item ${step3Done ? "done" : ""}"><span class="stepper-dot">3</span><span>${t.pracFlow3.replace(/^3\.\s*/, "")}</span></div>
+    <div class="stepper-item ${step4Done ? "done" : ""}"><span class="stepper-dot">4</span><span>${t.pracFlow4.replace(/^4\.\s*/, "")}</span></div>
+  `;
+
+  // ШАГ 1: Условие + Чертёж + Қысқа ереже + Тұспал
+  $("pracStep1Title").textContent = t.pracStep1Title;
+  $("pracProblemText").textContent = loc.problem;
+  $("pracGoalLabel").textContent = t.pracGoalLabel;
+  $("pracGoalText").textContent = loc.taskGoal;
+
+  const imgEl = $("pracDiagramImg");
+  imgEl.onerror = function() {
+    this.onerror = null;
+    this.src = task.diagramPng;
+  };
+  imgEl.src = task.diagramSvg;
+  imgEl.alt = loc.diagramAlt;
+
+  $("pracRuleBtnLabel").textContent = t.pracRuleBtn;
+  $("pracHintBtnLabel").textContent = t.pracHintBtn;
+  $("pracRuleToggleBtn").classList.toggle("open", ps.ruleOpen);
+  $("pracHintToggleBtn").classList.toggle("open", ps.hintOpen);
+
+  $("pracRuleHeading").textContent = loc.ruleTitle;
+  $("pracRuleText").textContent = loc.ruleText;
+  $("pracRulePanel").classList.toggle("hide", !ps.ruleOpen);
+
+  $("pracHintHeading").textContent = t.pracHintHeading;
+  $("pracHintText").textContent = loc.hint;
+  $("pracHintPanel").classList.toggle("hide", !ps.hintOpen);
+
+  // ШАГ 2: Математикалық модель
+  $("pracStep2Title").textContent = t.pracStep2Title;
+  $("pracModelPrompt").textContent = loc.modelPrompt;
+  const modelInput = $("pracModelInput");
+  modelInput.placeholder = loc.modelPlaceholder;
+  modelInput.value = ps.modelText;
+  $("pracModelNote").textContent = t.pracModelNote;
+
+  // ШАГ 3: График (только B и C) + Числовые поля + Проверка
+  $("pracStep3Title").textContent = task.hasGraph ? t.pracStep3TitleGraph : t.pracStep3TitleCalc;
+  $("pracGraphBlock").classList.toggle("hide", !task.hasGraph);
+
+  if (task.hasGraph) {
+    const g = task.graph;
+    const gLoc = g[state.lang];
+    $("pracDigitalTaskText").textContent = gLoc.digitalTask;
+    $("pracGraphParamLbl").textContent = `${gLoc.paramName} → ${gLoc.yName}`;
+    const sl = $("pracSliderInput");
+    sl.min = g.min;
+    sl.max = g.max;
+    sl.step = g.step;
+    sl.value = ps.sliderX;
+    $("pracSliderMin").textContent = `${fmt(g.min, 1)} ${gLoc.xUnit}`;
+    $("pracSliderMax").textContent = `${fmt(g.max, 1)} ${gLoc.xUnit}`;
+    $("pracCompareLabel").textContent = t.pracCompareLabel;
+    renderPracticeCompareControls(task);
+  }
+
+  renderPracticeInputs(task);
+  renderPracticeCheckFeedback(task);
+
+  $("pracCheckBtnLabel").textContent = t.pracCheckBtn;
+  $("pracResetBtnLabel").textContent = t.pracResetBtn;
+
+  // ШАГ 4: Кәсіби қорытынды + Разблокируемое решение
+  $("pracStep4Title").textContent = t.pracStep4Title;
+  $("pracConclusionQ").textContent = loc.conclusionQuestion;
+  const concInput = $("pracConclusionInput");
+  concInput.placeholder = loc.conclusionPlaceholder;
+  concInput.value = ps.conclusionText;
+  $("pracConclusionNote").textContent = t.pracConclusionNote;
+
+  renderPracticeSolutionBlock(task);
+
+  // ШАГ 5: Өзін-өзі тексеру сұрағы (1 из 3)
+  renderPracticeQuizBlock(task);
+
+  if (task.hasGraph) {
+    setTimeout(() => drawPracticeGraph(task), 0);
+  }
+}
+
+function renderPracticeInputs(task) {
+  const t = UI_TEXT[state.lang];
+  const ps = getPracticeState(task);
+
+  $("pracInputsGrid").innerHTML = task.inputs.map((inp) => {
+    const iLoc = inp[state.lang];
+    const val = ps.values[inp.key] ?? "";
+    const res = ps.fieldResults[inp.key];
+    let stateClass = "";
+    let statusHtml = "";
+    if (res === true) {
+      stateClass = "state-ok";
+      statusHtml = `<div class="field-status-msg ok">${t.pracFieldOk}</div>`;
+    } else if (res === false) {
+      stateClass = "state-err";
+      const isEmpty = !String(val).trim();
+      statusHtml = `<div class="field-status-msg err">${isEmpty ? t.pracFieldEmpty : t.pracFieldErr}</div>`;
+    } else {
+      statusHtml = `<div class="field-status-msg"></div>`;
+    }
+
+    return `
+      <div class="prac-input-item">
+        <label class="prac-input-label" for="prac_inp_${inp.key}">${iLoc.label}</label>
+        <div class="unit-input-group ${stateClass}" id="prac_wrap_${inp.key}">
+          <input
+            id="prac_inp_${inp.key}"
+            type="text"
+            inputmode="decimal"
+            autocomplete="off"
+            class="unit-input-field"
+            value="${escapeAttr(val)}"
+            placeholder="${escapeAttr(iLoc.placeholder)}"
+            oninput="onPracticeNumericInput('${inp.key}', this.value)"
+          />
+          <span class="unit-addon">${iLoc.unit}</span>
+        </div>
+        ${statusHtml}
+      </div>
+    `;
+  }).join("");
+
+  // Дополнительный выбор выгодного поставщика (задача A)
+  const choiceBox = $("pracChoiceBlock");
+  if (task.choiceInput) {
+    choiceBox.classList.remove("hide");
+    const cLoc = task.choiceInput[state.lang];
+    let choiceStatusHtml = `<div class="field-status-msg"></div>`;
+    if (ps.choiceResult === true) {
+      choiceStatusHtml = `<div class="field-status-msg ok">${t.pracFieldOk}</div>`;
+    } else if (ps.choiceResult === false) {
+      choiceStatusHtml = `<div class="field-status-msg err">${t.pracFieldErr}</div>`;
+    }
+    choiceBox.innerHTML = `
+      <div class="prac-input-label">${cLoc.label}</div>
+      <div class="prac-choice-options">
+        ${cLoc.options.map((opt) => {
+          const isSel = ps.choiceValue === opt.value;
+          let extra = isSel ? "selected" : "";
+          if (isSel && ps.choiceResult === true) extra += " state-ok";
+          if (isSel && ps.choiceResult === false) extra += " state-err";
+          return `
+            <button type="button" class="prac-choice-btn ${extra}" onclick="selectPracticeChoice('${opt.value}')">
+              <span class="prac-quiz-opt-key">${opt.value}</span>
+              <span>${opt.text}</span>
+            </button>
+          `;
+        }).join("")}
+      </div>
+      ${choiceStatusHtml}
+    `;
+  } else {
+    choiceBox.classList.add("hide");
+    choiceBox.innerHTML = "";
+  }
+}
+
+function renderPracticeCheckFeedback(task) {
+  const t = UI_TEXT[state.lang];
+  const ps = getPracticeState(task);
+  const el = $("pracCheckFeedback");
+
+  if (!ps.lastCheckSummary) {
+    el.className = "prac-feedback-banner hide";
+    el.textContent = "";
+    return;
+  }
+
+  const s = ps.lastCheckSummary;
+  if (s.empty) {
+    el.className = "prac-feedback-banner warn";
+    el.textContent = t.pracNeedInputMsg;
+  } else if (s.correctCount === s.totalCount) {
+    el.className = "prac-feedback-banner ok";
+    el.textContent = t.pracAllOkMsg;
+  } else {
+    el.className = "prac-feedback-banner err";
+    el.textContent = t.pracPartialMsg
+      .replace("{ok}", s.correctCount)
+      .replace("{total}", s.totalCount);
+  }
+}
+
+function renderPracticeSolutionBlock(task) {
+  const t = UI_TEXT[state.lang];
+  const loc = task[state.lang];
+  const ps = getPracticeState(task);
+
+  const btn = $("pracSolutionBtn");
+  const lockIcon = $("pracLockIcon");
+  const hintEl = $("pracSolutionLockHint");
+  const panel = $("pracSolutionPanel");
+
+  btn.disabled = !ps.hasAttempted;
+  btn.classList.toggle("open", ps.solutionOpen);
+  $("pracSolutionBtnLabel").textContent = ps.solutionOpen ? t.pracSolHide : t.pracSolShow;
+
+  if (!ps.hasAttempted) {
+    lockIcon.innerHTML = `<rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>`;
+    hintEl.textContent = t.pracSolLockHint;
+  } else {
+    lockIcon.innerHTML = `<path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>`;
+    hintEl.textContent = ps.solutionOpen ? "" : t.pracSolUnlockedHint;
+  }
+
+  panel.classList.toggle("hide", !(ps.hasAttempted && ps.solutionOpen));
+  if (ps.hasAttempted && ps.solutionOpen) {
+    $("pracKeyHeading").textContent = t.pracKeyHeading;
+    $("pracSolutionSteps").innerHTML = loc.solutionSteps.map((st, idx) => `
+      <li class="sol-step">
+        <span class="sol-step-num">${idx + 1}</span>
+        <span>${st}</span>
+      </li>
+    `).join("");
+    $("pracSolutionSummary").innerHTML = `<strong>${t.answerWord}</strong> ${loc.solutionSummary}`;
+    $("pracSampleHeading").textContent = t.pracSampleHeading;
+    $("pracSampleText").textContent = loc.sampleConclusion;
+  }
+}
+
+function renderPracticeQuizBlock(task) {
+  const t = UI_TEXT[state.lang];
+  const loc = task[state.lang];
+  const ps = getPracticeState(task);
+  const q = loc.quiz;
+
+  $("pracQuizBadge").textContent = t.pracQuizBadge;
+  $("pracQuizTitle").textContent = t.pracQuizTitle;
+  $("pracQuizNote").textContent = t.pracQuizNote;
+  $("pracQuizQuestion").textContent = q.question;
+
+  $("pracQuizOptions").innerHTML = q.options.map((opt) => {
+    let cls = "";
+    if (ps.quizChoice) {
+      if (opt.key === q.correct) cls = "is-correct";
+      else if (opt.key === ps.quizChoice) cls = "is-wrong";
+    }
+    return `
+      <button type="button" class="prac-quiz-opt ${cls}" onclick="selectPracticeQuiz('${opt.key}')">
+        <span class="prac-quiz-opt-key">${opt.key}</span>
+        <span>${opt.text}</span>
+      </button>
+    `;
+  }).join("");
+
+  const fb = $("pracQuizFeedback");
+  if (!ps.quizChoice) {
+    fb.className = "prac-quiz-feedback hide";
+    fb.textContent = "";
+  } else {
+    const isRight = ps.quizChoice === q.correct;
+    fb.className = `prac-quiz-feedback ${isRight ? "ok" : "err"}`;
+    fb.innerHTML = isRight
+      ? `<strong>${t.pracQuizRight}</strong> ${q.explanation}`
+      : `<strong>${t.pracQuizWrong} ${q.correct}.</strong> ${q.explanation}`;
+  }
+}
+
+function renderPracticeCompareControls(task) {
+  const g = task.graph;
+  const gLoc = g[state.lang];
+  const ps = getPracticeState(task);
+
+  $("pracCompareBtns").innerHTML = g.comparePoints.map((pt) => {
+    const active = Math.abs(ps.sliderX - pt) < 0.01 ? "active" : "";
+    return `
+      <button type="button" class="prac-compare-btn ${active}" onclick="setPracticeSliderPoint(${pt})">
+        x = ${fmt(pt, 1)} ${gLoc.xUnit}
+      </button>
+    `;
+  }).join("");
+
+  $("pracCompareTable").innerHTML = g.comparePoints.map((pt) => {
+    const visited = Boolean(ps.visitedCompare[pt]) || Math.abs(ps.sliderX - pt) < 0.01;
+    if (Math.abs(ps.sliderX - pt) < 0.01) {
+      ps.visitedCompare[pt] = true;
+    }
+    const yVal = visited ? `${fmt(g.evalFn(pt), 1)} ${gLoc.yUnit}` : "—";
+    return `
+      <div class="prac-cmp-cell ${visited ? "visited" : ""}">
+        <div class="prac-cmp-x">x = ${fmt(pt, 1)} ${gLoc.xUnit}</div>
+        <div class="prac-cmp-y">${yVal}</div>
+      </div>
+    `;
+  }).join("");
+}
+
+/**
+ * Интерактивный график для задач B и C:
+ * - Экстремум НЕ отмечен и НЕ подписан до открытия «Шешуін көру»!
+ * - Формула на графике НЕ показывается до открытия решения!
+ */
+function drawPracticeGraph(task) {
+  const canvas = $("pracGraphCanvas");
+  if (!canvas || !task || !task.hasGraph) return;
+
+  const g = task.graph;
+  const gLoc = g[state.lang];
+  const ps = getPracticeState(task);
+  const x = Number(ps.sliderX);
+  const y = g.evalFn(x);
+
+  $("pracGraphReadout").textContent = `x = ${fmt(x, 2)} ${gLoc.xUnit}  →  ${fmt(y, 1)} ${gLoc.yUnit}`;
+
+  const w = Math.max(240, canvas.clientWidth || 440);
+  const isNarrow = w < 320;
+  const h = isNarrow ? 225 : 255;
+  const dpr = window.devicePixelRatio || 1;
+  canvas.width = Math.round(w * dpr);
+  canvas.height = Math.round(h * dpr);
+
+  const ctx = canvas.getContext("2d");
+  ctx.scale(dpr, dpr);
+  ctx.clearRect(0, 0, w, h);
+
+  const padL = isNarrow ? 52 : 62;
+  const padR = 14;
+  const padT = 26;
+  const padB = 40;
+  const plotW = w - padL - padR;
+  const plotH = h - padT - padB;
+
+  const minX = g.min;
+  const maxX = g.max;
+  const N = 180;
+  const ys = [];
+  for (let i = 0; i <= N; i++) {
+    const xi = minX + ((maxX - minX) * i) / N;
+    const yi = g.evalFn(xi);
+    if (Number.isFinite(yi)) ys.push(yi);
+  }
+
+  let minY = Math.min(...ys);
+  let maxY = Math.max(...ys);
+  if (task.id === "prac-b") minY = 0;
+  const pad = Math.max((maxY - minY) * 0.16, 1);
+  if (task.id !== "prac-b") minY = Math.max(0, minY - pad);
+  maxY += pad;
+
+  const toX = (v) => padL + ((v - minX) / (maxX - minX)) * plotW;
+  const toY = (v) => padT + ((maxY - v) / (maxY - minY)) * plotH;
+
+  // Сетка и оси
+  ctx.strokeStyle = "#e2ece7";
+  ctx.lineWidth = 1;
+  ctx.font = `600 ${isNarrow ? 10 : 11}px 'Golos Text', sans-serif`;
+  ctx.fillStyle = "#556b65";
+
+  for (let i = 0; i <= 4; i++) {
+    const gx = padL + (plotW * i) / 4;
+    const gy = padT + (plotH * i) / 4;
+    ctx.beginPath();
+    ctx.moveTo(gx, padT); ctx.lineTo(gx, padT + plotH);
+    ctx.moveTo(padL, gy); ctx.lineTo(padL + plotW, gy);
+    ctx.stroke();
+
+    const xv = minX + ((maxX - minX) * i) / 4;
+    const yv = maxY - ((maxY - minY) * i) / 4;
+    ctx.textAlign = "center";
+    ctx.fillText(fmt(xv, 1), gx, h - 21);
+    ctx.textAlign = "right";
+    ctx.fillText(fmtCompact(yv), padL - 6, gy + 3.5);
+  }
+
+  // Подписи единиц у осей (без формулы, строго без пересечения с цифрами)
+  ctx.fillStyle = "#083d30";
+  ctx.font = `700 ${isNarrow ? 10 : 11}px 'IBM Plex Mono', monospace`;
+  ctx.textAlign = "center";
+  ctx.fillText(`x (${gLoc.xUnit})`, padL + plotW / 2, h - 5);
+  ctx.textAlign = "left";
+  ctx.fillText(gLoc.yUnit, padL + 2, padT - 9);
+
+  // Кривая модели
+  ctx.beginPath();
+  for (let i = 0; i <= N; i++) {
+    const xi = minX + ((maxX - minX) * i) / N;
+    const yi = g.evalFn(xi);
+    if (i === 0) ctx.moveTo(toX(xi), toY(yi));
+    else ctx.lineTo(toX(xi), toY(yi));
+  }
+  ctx.strokeStyle = "#0b5342";
+  ctx.lineWidth = 3;
+  ctx.stroke();
+
+  // Экстремум показываем ТОЛЬКО после того как ученик открыл решение!
+  if (ps.solutionOpen) {
+    const ex = toX(g.extremumX);
+    const ey = toY(g.extremumY);
+    ctx.strokeStyle = "#c78309";
+    ctx.lineWidth = 1.4;
+    ctx.setLineDash([4, 3]);
+    ctx.beginPath();
+    ctx.moveTo(ex, padT + plotH);
+    ctx.lineTo(ex, ey);
+    ctx.lineTo(padL, ey);
+    ctx.stroke();
+    ctx.setLineDash([]);
+
+    ctx.beginPath();
+    ctx.arc(ex, ey, 8, 0, Math.PI * 2);
+    ctx.fillStyle = "rgba(238, 176, 43, 0.35)";
+    ctx.fill();
+    ctx.strokeStyle = "#c78309";
+    ctx.lineWidth = 2;
+    ctx.stroke();
+
+    ctx.font = `700 ${isNarrow ? 10 : 11}px 'Golos Text', sans-serif`;
+    const shortBadge = `${task.id === "prac-b" ? "Max" : "Min"}: (${fmt(g.extremumX, 1)} ${gLoc.xUnit}; ${fmt(g.extremumY, 0)} ${gLoc.yUnit})`;
+    const badgeText = ctx.measureText(gLoc.extremumBadge).width + 16 <= plotW - 6
+      ? gLoc.extremumBadge
+      : shortBadge;
+    const ebW = ctx.measureText(badgeText).width + 14;
+    const ebX = Math.min(Math.max(ex - ebW / 2, 6), w - ebW - 6);
+    const ebY = padT + 4;
+    ctx.fillStyle = "#083d30";
+    ctx.beginPath();
+    ctx.roundRect(ebX, ebY, ebW, 20, 4);
+    ctx.fill();
+    ctx.fillStyle = "#f6c44e";
+    ctx.textAlign = "center";
+    ctx.fillText(badgeText, ebX + ebW / 2, ebY + 13.5);
+  }
+
+  // Пунктирные проекции текущей точки ученика
+  const px = toX(x);
+  const py = toY(y);
+  ctx.strokeStyle = "rgba(11, 83, 66, 0.45)";
+  ctx.lineWidth = 1.4;
+  ctx.setLineDash([4, 3]);
+  ctx.beginPath();
+  ctx.moveTo(px, padT + plotH);
+  ctx.lineTo(px, py);
+  ctx.lineTo(padL, py);
+  ctx.stroke();
+  ctx.setLineDash([]);
+
+  // Текущая точка ползунка
+  ctx.beginPath();
+  ctx.arc(px, py, 6.5, 0, Math.PI * 2);
+  ctx.fillStyle = "#eeb02b";
+  ctx.fill();
+  ctx.strokeStyle = "#083d30";
+  ctx.lineWidth = 2.2;
+  ctx.stroke();
+
+  // Выноска координат текущей точки
+  const callout = `(${fmt(x, 2)} ${gLoc.xUnit}; ${fmt(y, 1)} ${gLoc.yUnit})`;
+  ctx.font = `700 ${isNarrow ? 10.5 : 11.5}px 'Golos Text', sans-serif`;
+  const bw = ctx.measureText(callout).width + 14;
+  const bx = Math.min(Math.max(px - bw / 2, 6), w - bw - 6);
+  let by = py - 30;
+  if (by < padT + (ps.solutionOpen ? 28 : 4)) by = py + 12;
+  if (by + 22 > padT + plotH - 4) by = padT + plotH - 26;
+
+  ctx.fillStyle = "#fdf1cf";
+  ctx.strokeStyle = "#c78309";
+  ctx.lineWidth = 1.5;
+  ctx.beginPath();
+  ctx.roundRect(bx, by, bw, 22, 4);
+  ctx.fill();
+  ctx.stroke();
+
+  ctx.fillStyle = "#13231f";
+  ctx.textAlign = "center";
+  ctx.fillText(callout, bx + bw / 2, by + 15);
+}
+
+// Обработчики событий раздела «Өз бетіңше шығар»
+window.togglePracticeRule = function() {
+  const task = getCurrentPracticeTask();
+  if (!task) return;
+  const ps = getPracticeState(task);
+  ps.ruleOpen = !ps.ruleOpen;
+  $("pracRuleToggleBtn").classList.toggle("open", ps.ruleOpen);
+  $("pracRulePanel").classList.toggle("hide", !ps.ruleOpen);
+};
+
+window.togglePracticeHint = function() {
+  const task = getCurrentPracticeTask();
+  if (!task) return;
+  const ps = getPracticeState(task);
+  ps.hintOpen = !ps.hintOpen;
+  $("pracHintToggleBtn").classList.toggle("open", ps.hintOpen);
+  $("pracHintPanel").classList.toggle("hide", !ps.hintOpen);
+};
+
+window.onPracticeModelInput = function(val) {
+  const task = getCurrentPracticeTask();
+  if (!task) return;
+  getPracticeState(task).modelText = val;
+};
+
+window.onPracticeNumericInput = function(key, val) {
+  const task = getCurrentPracticeTask();
+  if (!task) return;
+  const ps = getPracticeState(task);
+  ps.values[key] = val;
+};
+
+window.selectPracticeChoice = function(val) {
+  const task = getCurrentPracticeTask();
+  if (!task) return;
+  const ps = getPracticeState(task);
+  ps.choiceValue = val;
+  ps.choiceResult = null;
+  renderPracticeInputs(task);
+};
+
+window.onPracticeSliderChange = function(val) {
+  const task = getCurrentPracticeTask();
+  if (!task || !task.hasGraph) return;
+  const ps = getPracticeState(task);
+  ps.sliderX = Number(val);
+  renderPracticeCompareControls(task);
+  drawPracticeGraph(task);
+};
+
+window.setPracticeSliderPoint = function(pt) {
+  const task = getCurrentPracticeTask();
+  if (!task || !task.hasGraph) return;
+  const ps = getPracticeState(task);
+  ps.sliderX = Number(pt);
+  ps.visitedCompare[pt] = true;
+  $("pracSliderInput").value = ps.sliderX;
+  renderPracticeCompareControls(task);
+  drawPracticeGraph(task);
+};
+
+window.onPracticeConclusionInput = function(val) {
+  const task = getCurrentPracticeTask();
+  if (!task) return;
+  getPracticeState(task).conclusionText = val;
+};
+
+window.checkPracticeAnswers = function() {
+  const task = getCurrentPracticeTask();
+  if (!task) return;
+  const ps = getPracticeState(task);
+
+  const anyNumericFilled = task.inputs.some(inp => String(ps.values[inp.key] ?? "").trim().length > 0);
+  const anyChoiceFilled = Boolean(task.choiceInput && ps.choiceValue);
+
+  if (!anyNumericFilled && !anyChoiceFilled) {
+    ps.lastCheckSummary = { empty: true, correctCount: 0, totalCount: task.inputs.length + (task.choiceInput ? 1 : 0) };
+    renderPracticeCheckFeedback(task);
+    return;
+  }
+
+  let correctCount = 0;
+  let totalCount = task.inputs.length + (task.choiceInput ? 1 : 0);
+
+  task.inputs.forEach((inp) => {
+    const parsed = parseFlexibleNumber(ps.values[inp.key]);
+    const isOk = Number.isFinite(parsed) && Math.abs(parsed - inp.expected) <= (inp.tolerance ?? 0.01);
+    ps.fieldResults[inp.key] = isOk;
+    if (isOk) correctCount++;
+  });
+
+  if (task.choiceInput) {
+    const cOk = ps.choiceValue === task.choiceInput.expected;
+    ps.choiceResult = cOk;
+    if (cOk) correctCount++;
+  }
+
+  ps.hasAttempted = true;
+  ps.allCorrect = correctCount === totalCount;
+  ps.lastCheckSummary = { empty: false, correctCount, totalCount };
+
+  renderPracticeTask();
+};
+
+window.resetPracticeTask = function() {
+  const task = getCurrentPracticeTask();
+  if (!task) return;
+  delete state.practiceState[task.id];
+  renderPracticeTask();
+};
+
+window.togglePracticeSolution = function() {
+  const task = getCurrentPracticeTask();
+  if (!task) return;
+  const ps = getPracticeState(task);
+  if (!ps.hasAttempted) return;
+  ps.solutionOpen = !ps.solutionOpen;
+  renderPracticeSolutionBlock(task);
+  if (task.hasGraph) {
+    drawPracticeGraph(task);
+  }
+};
+
+window.selectPracticeQuiz = function(optionKey) {
+  const task = getCurrentPracticeTask();
+  if (!task) return;
+  const ps = getPracticeState(task);
+  ps.quizChoice = optionKey;
+  renderPracticeQuizBlock(task);
+};
 
 document.addEventListener("DOMContentLoaded", initApp);
