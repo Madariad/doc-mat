@@ -633,9 +633,14 @@
                   </div>
                   <span id="pracQuizNote" class="prac-quiz-note"></span>
                 </div>
-                <p id="pracQuizQuestion" class="prac-quiz-question"></p>
-                <div id="pracQuizOptions" class="prac-quiz-options"></div>
-                <div id="pracQuizFeedback" class="prac-quiz-feedback hide" role="status" aria-live="polite"></div>
+                <div id="pracQuizGate" class="hide">
+                  <button id="pracQuizOpenBtn" type="button" class="nav-action-btn" onclick="openPracticeQuiz()"></button>
+                </div>
+                <div id="pracQuizBody">
+                  <p id="pracQuizQuestion" class="prac-quiz-question"></p>
+                  <div id="pracQuizOptions" class="prac-quiz-options"></div>
+                  <div id="pracQuizFeedback" class="prac-quiz-feedback hide" role="status" aria-live="polite"></div>
+                </div>
               </div>
 
             </div>

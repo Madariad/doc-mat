@@ -143,6 +143,7 @@ const UI_TEXT = {
     pracQuizBadge: "ӨЗІН-ӨЗІ ТЕКСЕРУ",
     pracQuizTitle: "Бекіту сұрағы",
     pracQuizNote: "Жаттығу сұрағы · серверге сақталмайды",
+    pracQuizOpenBtn: "Өзін-өзі тексеру сұрағын ашу",
     pracQuizRight: "Дұрыс!",
     pracQuizWrong: "Қате. Дұрыс жауап:",
 
@@ -280,6 +281,7 @@ const UI_TEXT = {
     pracQuizBadge: "САМОПРОВЕРКА",
     pracQuizTitle: "Вопрос для закрепления",
     pracQuizNote: "Тренировочный вопрос · на сервер не отправляется",
+    pracQuizOpenBtn: "Открыть вопрос самопроверки",
     pracQuizRight: "Верно!",
     pracQuizWrong: "Неверно. Правильный ответ:",
 
@@ -1859,6 +1861,7 @@ function getPracticeState(task) {
       solutionOpen: false,
       sliderX: task.hasGraph ? task.graph.initialValue : 0,
       visitedCompare: {},
+      quizOpen: false,
       quizChoice: null
     };
   }
@@ -2240,6 +2243,14 @@ function renderPracticeQuizBlock(task) {
   $("pracQuizBadge").textContent = t.pracQuizBadge;
   $("pracQuizTitle").textContent = t.pracQuizTitle;
   $("pracQuizNote").textContent = t.pracQuizNote;
+
+  const quizVisible = ps.hasAttempted || ps.quizOpen || Boolean(ps.quizChoice);
+  $("pracQuizGate").classList.toggle("hide", quizVisible);
+  $("pracQuizBody").classList.toggle("hide", !quizVisible);
+  $("pracQuizOpenBtn").textContent = t.pracQuizOpenBtn;
+
+  if (!quizVisible) return;
+
   $("pracQuizQuestion").textContent = q.question;
 
   $("pracQuizOptions").innerHTML = q.options.map((opt) => {
@@ -2599,6 +2610,13 @@ window.togglePracticeSolution = function() {
   if (task.hasGraph) {
     drawPracticeGraph(task);
   }
+};
+
+window.openPracticeQuiz = function() {
+  const task = getCurrentPracticeTask();
+  if (!task) return;
+  getPracticeState(task).quizOpen = true;
+  renderPracticeQuizBlock(task);
 };
 
 window.selectPracticeQuiz = function(optionKey) {
